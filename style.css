@@ -4,6 +4,41 @@ body {
     margin: 0;
     padding: 20px;
 }
+.conteiner {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.personagem {
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    background-color: #fafafa;
+}
+
+.personagem:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 10px;
+}
+
 .conteudo-personagem {
     display: flex;
     align-items: center;
@@ -14,4 +49,13 @@ body {
 .conteudo-personagem img {
     width: 150px;
     border-radius: 8px;
+}
+.personagem {
+    transition: 0.3s ease, box shadow 0.3s ease;
+    border-radius: 8px;
+    padding: 10px;
+}
+.personagem:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }

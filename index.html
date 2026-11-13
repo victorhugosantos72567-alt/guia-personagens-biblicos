@@ -9,7 +9,12 @@
     <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap" rel="stylesheet">
 </head>
 <body>
+<main class = "container">
     <h1>Personagens Bíblicos 📖✝️</h1>
+<section class= "leitura diária"> 
+    <h2>Leitura Diária</h2>
+    <p id="capitulo-do-dia">Carregando leitura...</p>
+</section>
 <style>
     body {
         background-color: lightblue;
@@ -18,29 +23,46 @@
     h1 {
         color:whitesmoke;
     }
+    h2 {
+        color:blue;
+    }
 </style>
-<details>
+<details class="personagem">
     <summary>Moisés</summary>
     <p>Moisés foi um líder israelita que libertou o povo de Egito e recebeu as Dez Mandamentos.</p>
     <div class="conteudo-personagem">
         <img src="moises.webp.webp" alt="Moisés">
     </div>
 </details>
-<details>
+<details class="personagem">
     <summary>Jesus Cristo</summary>
-    <p>Jesus Cristo é a figura central do Cristianismo, considerado o Filho de Deus e Salvador da humanidade.</p>
+    <p>Jesus Cristo é o ser mais maravilhoso, considerado o Filho de Deus e Salvador da humanidade.</p>
+    <div  class="conteudo-personagem">
+        <img src="jesus.webp" alt="Jesus Cristo">
+    </div>
 </details> 
-<details>
+<details class="personagem">
     <summary>Davi</summary>
     <p>Davi foi um rei de Israel, conhecido por sua fé em Deus e por derrotar o gigante Golias.</p>
+    <div class="conteudo-personagem">
+        <img src="davi.webp" alt="Davi">
+    </div>
 </details>
-<details>
+<details class="personagem">
     <summary>Pedro</summary>
     <p>Pedro foi um dos discípulos de Jesus Cristo e um dos líderes da Igreja primitiva.</p>
+    <div class="conteudo-personagem">
+        <img src="pedro.webp" alt="Pedro">
+    </div>
 </details>
-<details>
+<details class="personagem">
     <summary>Paulo</summary>
-    <p>Paulo, também conhecido como Saulo de Tarso, foi um apóstolo que desempenhou um papel crucial na disseminação do Cristianismo.</p>
+    <p>Paulo, é o homem que mais escreveu cartas na Bíblia, além de ter espalhado o evangelho por toda a região do Império Romano.</p>
+    <div class="conteudo-personagem">
+        <img src="paulo.webp" alt="Paulo">
+    </div>
 </details>
+</main>
+<script src="script.js"></script>
 </body>
 </html>

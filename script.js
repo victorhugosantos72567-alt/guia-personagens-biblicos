@@ -1,14 +1,17 @@
 const capitulos = [
-    "Gênesis 1  - A criação",
-    "Êxodo 19 - O chamado de Moisés",
-    "Salmos 23 - O Senhor é meu pastor",
-    "Mateus 5 - O Sermão da Montanha",
-    "Deuteronômio 6 - O amor a Deus",
-    "Josué 1 - A coragem de Josué",
-    "Isaías 53 - O Servo Sofredor",
+    { texto: "Gênesis 1  - A criação", link: "https://www.bibliaonline.com.br/acf/gn/1" },
+    { texto: "Êxodo 20 - Os Dez Mandamentos", link: "https://www.bibliaonline.com.br/acf/ex/20" },
+    { texto: "Salmos 23 - O Senhor é meu pastor", link: "https://www.bibliaonline.com.br/acf/sl/23" },
+    { texto: "Mateus 5 - O Sermão da Montanha", link: "https://www.bibliaonline.com.br/acf/mt/5" },
+    { texto: "Deuteronômio 6 - O amor a Deus", link: "https://www.bibliaonline.com.br/acf/dt/6" },
+    { texto: "Josué 1 - A coragem de Josué", link: "https://www.bibliaonline.com.br/acf/js/1" },
+    { texto: "Isaías 53 - O Servo Sofredor", link: "https://www.bibliaonline.com.br/acf/is/53" },
 ];
 const hoje = new Date();
-const capituloDoDia = Math.floor(hoje.getTime() / (1000 * 60 * 60 * 24)) % capitulos.length;
+const capituloDoDia = Math.floor(hoje.getTime() / (1000 * 60 * 60 * 24));
 const indice = capituloDoDia % capitulos.length;
 
-document.getElementById("capitulo-do-dia").textContent = capitulos[indice];
+const capituloSelecionado = capitulos[indice];
+
+document.getElementById("capitulo-do-dia").textContent = capituloSelecionado.texto;
+document.getElementById("capitulo-do-dia").href = capituloSelecionado.link;

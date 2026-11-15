@@ -15,3 +15,29 @@ const capituloSelecionado = capitulos[indice];
 
 document.getElementById("capitulo-do-dia").textContent = capituloSelecionado.texto;
 document.getElementById("capitulo-do-dia").href = capituloSelecionado.link;
+
+const dataOntem = new Date();
+dataOntem.setDate(dataOntem.getDate() - 1);
+const ontem = dataOntem.toLocaleDateString();
+
+let streakAtual = localStorage.getItem("streakDias");
+let ultimaData = localStorage.getItem("ultimaData");
+
+if (ultimaData == hoje) {
+    streakAtual = Number(streakAtual);
+} else if (ultimaData == ontem) {
+    streakAtual = Number(streakAtual) + 1;
+} else {
+    streakAtual = 1;
+}
+
+localStorage.setItem("streakDias", streakAtual);
+localStorage.setItem("ultimaData", hoje);
+
+let MensagemStreak;
+if (streakAtual == 1) {
+    MensagemStreak = `🔥${streakAtual} dia de leitura`;
+} else {
+    MensagemStreak = `🔥${streakAtual} dias seguidos de leitura!`;
+}
+document.getElementById("streak").textContent = MensagemStreak;
